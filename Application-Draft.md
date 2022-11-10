@@ -15,4 +15,5 @@ The main framework. It will show the positions of nearby draft bottles, also pro
 - use of a local SQLite database: for storing token  
 - design and integration of an own launcher icon: will be done...  
 ### Technical structure
+![TechnicalStructure drawio](https://user-images.githubusercontent.com/70082542/201195437-4ace2adc-f14a-4a56-bf34-a466909859ea.png)
 ### UI Draft
