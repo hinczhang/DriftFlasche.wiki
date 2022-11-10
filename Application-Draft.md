@@ -17,3 +17,4 @@ The main framework. It will show the positions of nearby draft bottles, also pro
 ### Technical structure
 ![TechnicalStructure drawio](https://user-images.githubusercontent.com/70082542/201195437-4ace2adc-f14a-4a56-bf34-a466909859ea.png)
 ### UI Draft
+The basic draft has already been achieved, and further details will be added into our framework:  
