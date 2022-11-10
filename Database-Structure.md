@@ -13,4 +13,5 @@ The basic structure is:
 > **content:** the bottle text, leaving the message  
 > **type:** the bottle type, a message, a comment or a warning  
 > **affiliate:** the affiliate comment from other users. Complex structure  
+> **position:** the lat and lon of the bottle  
 
