@@ -25,9 +25,9 @@ The basic draft has already been achieved, and further details will be added int
 ![4e125a708515b9028dd5d39f9c6ceaa](https://user-images.githubusercontent.com/70082542/201426039-1782e53f-4ea9-4639-a608-480072ba01fc.jpg)  
 **Not Achieved**  
 - Dialog for dropping the bottle:  
-
+![image](https://user-images.githubusercontent.com/70082542/201426757-1682a99a-3497-4c22-b32b-304641a1dd09.png)  
 - Dialog for operating the bottle:  
-
+![image](https://user-images.githubusercontent.com/70082542/201427188-4d645cb4-a4f9-4c3b-8f45-eeb53aaac5fc.png)  
 - Sidebar:  
-
+![image](https://user-images.githubusercontent.com/70082542/201427640-344014df-879c-4a4a-b2df-89c69c13ef98.png)  
 More...   
