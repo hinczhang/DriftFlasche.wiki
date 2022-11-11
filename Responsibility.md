@@ -1,0 +1,1 @@
+Zhang Jiongyan is responsible for the whole backend, frontend, database and UI design.
