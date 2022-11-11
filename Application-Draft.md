@@ -17,4 +17,17 @@ The main framework. It will show the positions of nearby draft bottles, also pro
 ### Technical structure
 ![TechnicalStructure drawio](https://user-images.githubusercontent.com/70082542/201195437-4ace2adc-f14a-4a56-bf34-a466909859ea.png)
 ### UI Draft
-The basic draft has already been achieved, and further details will be added into our framework:  
+The basic draft has already been achieved, and further details will be added into our framework: 
+**Already Achieved**  
+![525ef37dcb5dc03405f5c60222fe450](https://user-images.githubusercontent.com/70082542/201425969-95a470c8-3742-419e-9155-2ad09b85608b.jpg)  
+![f8666ba146fdf8d3fd250f1e8dbc9ee](https://user-images.githubusercontent.com/70082542/201426006-951564fc-d533-4d65-a8bf-20c58ad9d986.jpg)  
+![dda443e8547b37b2468acce0790eee1](https://user-images.githubusercontent.com/70082542/201426021-3b3d2076-ccfd-4b32-8b32-7f4248740bb6.jpg)  
+![4e125a708515b9028dd5d39f9c6ceaa](https://user-images.githubusercontent.com/70082542/201426039-1782e53f-4ea9-4639-a608-480072ba01fc.jpg)  
+**Not Achieved**  
+- Dialog for dropping the bottle:  
+
+- Dialog for operating the bottle:  
+
+- Sidebar:  
+
+More...   
