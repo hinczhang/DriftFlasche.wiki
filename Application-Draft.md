@@ -21,7 +21,7 @@ The basic draft has already been achieved, and further details will be added int
 **Already Achieved**  
 <img src="https://user-images.githubusercontent.com/70082542/201425969-95a470c8-3742-419e-9155-2ad09b85608b.jpg" width="300px"/>
 <img src="https://user-images.githubusercontent.com/70082542/201426006-951564fc-d533-4d65-a8bf-20c58ad9d986.jpg" width="300px"/>
-<img src="https://user-images.githubusercontent.com/70082542/201545238-05d07352-6318-42a0-93df-b8986b1c2b5e.jpg" width="300px"/>  
+<img src="https://user-images.githubusercontent.com/70082542/201545238-05d07352-6318-42a0-93df-b8986b1c2b5e.jpg" width="300px"/>
 <img src="https://user-images.githubusercontent.com/70082542/201545242-5c9b033d-d8d7-40e2-af55-cd016015409c.jpg" width="300px"/>
 <img src="https://user-images.githubusercontent.com/70082542/201545247-a5633702-11bb-4627-ba72-6474310f6071.jpg" width="300px"/>   
 **Not Achieved**  
