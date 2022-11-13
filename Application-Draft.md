@@ -26,7 +26,7 @@ The basic draft has already been achieved, and further details will be added int
 <img src="https://user-images.githubusercontent.com/70082542/201545247-a5633702-11bb-4627-ba72-6474310f6071.jpg" width="300px"/>   
 **Not Achieved**  
 - Dialog for operating the bottle:  
-<img src="https://user-images.githubusercontent.com/70082542/201427188-4d645cb4-a4f9-4c3b-8f45-eeb53aaac5fc.png" width="300px"/>   
+<img src="https://user-images.githubusercontent.com/70082542/201427188-4d645cb4-a4f9-4c3b-8f45-eeb53aaac5fc.png" width="300px"/>  
 - Sidebar:  
-<img src="https://user-images.githubusercontent.com/70082542/201427640-344014df-879c-4a4a-b2df-89c69c13ef98.png" width="300px"/>   
+<img src="https://user-images.githubusercontent.com/70082542/201427640-344014df-879c-4a4a-b2df-89c69c13ef98.png" width="300px"/>  
 More...   
