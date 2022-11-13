@@ -19,7 +19,7 @@ The main framework. It will show the positions of nearby draft bottles, also pro
 ### UI Draft
 The basic draft has already been achieved, and further details will be added into our framework: 
 **Already Achieved**  
-![525ef37dcb5dc03405f5c60222fe450](https://user-images.githubusercontent.com/70082542/201425969-95a470c8-3742-419e-9155-2ad09b85608b.jpg)  
+<img src = "https://user-images.githubusercontent.com/70082542/201425969-95a470c8-3742-419e-9155-2ad09b85608b.jpg", width = "300">  
 ![f8666ba146fdf8d3fd250f1e8dbc9ee](https://user-images.githubusercontent.com/70082542/201426006-951564fc-d533-4d65-a8bf-20c58ad9d986.jpg)  
 ![d12c88ab9700746d50a87350b67a791](https://user-images.githubusercontent.com/70082542/201545238-05d07352-6318-42a0-93df-b8986b1c2b5e.jpg)  
 ![8b12a8b275311bbd8249426a5a4c3b6](https://user-images.githubusercontent.com/70082542/201545242-5c9b033d-d8d7-40e2-af55-cd016015409c.jpg)  
