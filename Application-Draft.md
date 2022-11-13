@@ -27,7 +27,7 @@ The basic draft has already been achieved, and further details will be added int
 **Not Achieved**  
 - Dialog for operating the bottle:  
 
-<img src="https://user-images.githubusercontent.com/70082542/201427188-4d645cb4-a4f9-4c3b-8f45-eeb53aaac5fc.png" width="200px"/>  
+<img src="https://user-images.githubusercontent.com/70082542/201427188-4d645cb4-a4f9-4c3b-8f45-eeb53aaac5fc.png" width="350px"/>  
 
 - Sidebar:  
 
