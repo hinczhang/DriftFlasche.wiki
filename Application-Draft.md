@@ -31,6 +31,6 @@ The basic draft has already been achieved, and further details will be added int
 
 - Manage Personal Bottles:  
 
-<img src="https://user-images.githubusercontent.com/70082542/201622688-5aa87b0a-223b-4a01-b82f-43321b1f1cb2.jpg" width="200px"/>  
+<img src="https://user-images.githubusercontent.com/70082542/201622688-5aa87b0a-223b-4a01-b82f-43321b1f1cb2.jpg" width="350px"/>  
 
 More...   
