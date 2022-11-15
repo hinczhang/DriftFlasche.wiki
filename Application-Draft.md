@@ -34,3 +34,5 @@ The basic draft has already been achieved, and further details will be added int
 <img src="https://user-images.githubusercontent.com/70082542/201622688-5aa87b0a-223b-4a01-b82f-43321b1f1cb2.jpg" width="350px"/>  
 
 More...   
+### Responsibility
+Zhang Jiongyan is responsible for the whole backend, frontend, database and UI design.
